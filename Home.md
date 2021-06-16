@@ -1,4 +1,4 @@
-Welcome to the SnakeAdavanture wiki!
+![Welcome Screen](http://razsoft.in/img/WelcomeScreen.PNG)Welcome to the SnakeAdavanture wiki!
 
 It's a Simple Snake game made in java. Using graphics have three levels and 5 speed mode, 1 snake and 5 fruit verity.
 # How to run
